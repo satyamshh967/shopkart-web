@@ -1,16 +1,52 @@
-# React + Vite
+# shopkart-web 🛍️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Modern, Responsive E-Commerce Frontend Storefront.**
 
-Currently, two official plugins are available:
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📖 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+`shopkart-web` is the customer-facing e-commerce storefront for ShopKart. Built using React and Vite, it delivers an ultra-fast, smooth shopping experience with responsive product grids, dynamic filtering, and a seamless cart drawer.
 
-## Expanding the ESLint configuration
+Companion backend repository: **[shopkart-backend](https://github.com/satyamshh967/shopkart-backend)**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+
+- **⚡ Lightning-Fast Performance:** Powered by Vite HMR and optimized asset bundling.
+- **🛍️ Product Showcase:** Browse catalog items with high-resolution galleries, pricing, and availability.
+- **🛒 Dynamic Shopping Cart:** Add, remove, and adjust item quantities with instant subtotal and tax calculation.
+- **📱 Fully Responsive:** Mobile-first design looking sharp across smartphones, tablets, and wide monitors.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- **Node.js (v18+)**
+
+### Run Locally
+```bash
+# Clone repository
+git clone https://github.com/satyamshh967/shopkart-web.git
+cd shopkart-web
+
+# Install dependencies
+npm install
+
+# Start Vite dev server
+npm run dev
+```
+
+The application will be live at `http://localhost:5173`.
+
+---
+
+## 👤 Author
+- **Satyam Sharma** - [@satyamshh967](https://github.com/satyamshh967)
