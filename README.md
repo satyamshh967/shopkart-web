@@ -1,8 +1,8 @@
 # shopkart-web 🛍️
 
-> **Modern, Responsive E-Commerce Frontend Storefront.**
+> **Register, login and profile pages for ShopKart, built with React and Vite.**
 
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -11,25 +11,27 @@
 
 ## 📖 Overview
 
-`shopkart-web` is the customer-facing e-commerce storefront for ShopKart. Built using React and Vite, it delivers an ultra-fast, smooth shopping experience with responsive product grids, dynamic filtering, and a seamless cart drawer.
+`shopkart-web` is the front end for the ShopKart customer accounts API. It was the first step of the ShopKart project and covers sign-up and login only. It has no product pages or cart.
 
-Companion backend repository: **[shopkart-backend](https://github.com/satyamshh967/shopkart-backend)**
+Companion backend: **[shopkart-backend](https://github.com/satyamshh967/shopkart-backend)**
+
+Work continued in **[mern-starter](https://github.com/satyamshh967/mern-starter)**, which has the full store: products, cart, wishlist, orders and payments.
 
 ---
 
 ## ✨ Features
 
-- **⚡ Lightning-Fast Performance:** Powered by Vite HMR and optimized asset bundling.
-- **🛍️ Product Showcase:** Browse catalog items with high-resolution galleries, pricing, and availability.
-- **🛒 Dynamic Shopping Cart:** Add, remove, and adjust item quantities with instant subtotal and tax calculation.
-- **📱 Fully Responsive:** Mobile-first design looking sharp across smartphones, tablets, and wide monitors.
+- **Register** and **log in**, with errors shown on the form.
+- **Home page** that shows the logged-in customer's profile.
+- **Log out** from the navigation bar.
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- **Node.js (v18+)**
+- **Node.js (v20.19+)**
+- **shopkart-backend** running on port 5000
 
 ### Run Locally
 ```bash
